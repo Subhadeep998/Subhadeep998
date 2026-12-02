@@ -115,13 +115,13 @@ Eight free hubs for students, researchers and professionals. **Star ⭐ the ones
 <!-- live:start -->
 | Radar | Today's top item |
 |:--|:--|
-| 🏢 [**Company Radar**](https://github.com/Subhadeep998/Global-Company-Radar) | [Designing tomorrow’s airport journeys with the help of Microsoft Copilot](https://news.google.com/rss/articles/CBMivAFBVV95cUxQXzc1VlNYQ1RYZGJ4V2FvOEQzemd3b2VjYlBWYWlXRmpVZEloTUgtLWZLNl83UXc5ejc4c0YxTGVnWVhjZUJPMWFUWkQ0RDU2T21manJtSE9FbWFDcEdDeDhFWUxKaHhnMWhTajFra01aMElBTjNPSkdweGJGMDRLS09xOER4QmRpWVlGMW5LZDFXZmVNS2haRnl2YURVYlRNLWtNY0ZxUmpmSEVXbW9DWHNubW9tcThuVHJMQQ?oc=5) — _Microsoft_ |
-| ⚖️ [**Law Firm Radar**](https://github.com/Subhadeep998/Law-Firm-Radar) | [Latham & Watkins Advises Managers on METKA Group’s IPO](https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3l2ZmVuTWZ0dHFwNXUyb0k0N3hteDJWcUExT21ZQ0kyZHRJWTJ6SHNoUk5ncmxFSHZUWmx2NEt3dVdqQWJueDVvckk1ckJlV1lZVWFyUDVlWmY5cW1VM1pGeFVuU0ZEeTBVbXc5ZlVGdVZENkctdThKZHVCaVg4RXpn?oc=5) — _Latham Watkins_ |
+| 🏢 [**Company Radar**](https://github.com/Subhadeep998/Global-Company-Radar) | [Snowflake and Microsoft Bring Trusted AI to Every User](https://news.google.com/rss/articles/CBMifEFVX3lxTE9HSzhSQnIxUC02OGVkRlFkX1cxcFgzRFdTdEp5R09GVUYtUG5pcXNDRFdvM3Zsb1IzaThHOHhxUW81WlVoT01FTVJvUEtmc091X0tKendxLWs1ZHBSdEEtbEhmcklsYU1RcHVxaURXMWRuNnRDRG1FQ1QxVEs?oc=5) — _Microsoft_ |
+| ⚖️ [**Law Firm Radar**](https://github.com/Subhadeep998/Law-Firm-Radar) | [Kirkland advises CECONOMY on public delisting offer by JD.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxOR3VPOGtOaFZxNHNrenBRRF9hTGpxQlNNSGE0dGlHYkxKS1hUT3JMNVFHUWptUDQ4Rkg2XzlEcG5QNWl0QUlzLThJZXZIeWt4NU9KcU9RZzdqVWVLN1g4RmZGRWJlOFBNUWg4YzQ5dmJCYktPeGo5SDl4T3NzTXhSTU54dy1oRk5GdU1JaVVaTC1tdw?oc=5) — _Kirkland Ellis_ |
 | 🔬 [**Science Radar**](https://github.com/Subhadeep998/Science-Research-Radar) | [Oral small-molecule GLP-1 receptor agonist for type 2 diabetes and obesity](https://doi.org/10.1016/s0140-6736(25)02381-5) — _The Lancet_ |
-| 🤖 [**AI Docs Hub**](https://github.com/Subhadeep998/AI-Developer-Docs-Hub) | [anthropics/anthropic-sdk-python **v2.15.0**](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0) — _released 2026-11-30_ |
+| 🤖 [**AI Docs Hub**](https://github.com/Subhadeep998/AI-Developer-Docs-Hub) | [anthropics/anthropic-sdk-python **v2.16.0**](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0) — _released 2026-12-01_ |
 | 🇮🇳 [**India Dashboard**](https://github.com/Subhadeep998/India-Development-Dashboard) | [Press Note Details: Press Information Bureau](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVEZPTDlfQV8yWS1SLXhPMDY2eUhMSG5CQ0ZTd18xSmFmcjBhNDVhM3dhZGdFazNuOHVDNE1BWFJGb21sak9sSmxmbkhYUVVhSkR6UmZzMnRSRXVVYloycVlaSzV6OW1iZnFRRklGRlFKSV9FdEh2aS0wd1dtV1dNTjQxcTRyVDZOWW9OdDViMTliZw?oc=5) — _PIB_ |
 
-<sub>8 open-knowledge hubs · 5 refresh daily · updated automatically 01 Dec 2026 · all free and open</sub>
+<sub>8 open-knowledge hubs · 5 refresh daily · updated automatically 02 Dec 2026 · all free and open</sub>
 <!-- live:end -->
 
 ---
