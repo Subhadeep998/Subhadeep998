@@ -115,13 +115,13 @@ Eight free hubs for students, researchers and professionals. **Star ⭐ the ones
 <!-- live:start -->
 | Radar | Today's top item |
 |:--|:--|
-| 🏢 [**Company Radar**](https://github.com/Subhadeep998/Global-Company-Radar) | [Microsoft voluntary exit offer: 60,000 employees face final deadline on December 9](https://news.google.com/rss/articles/CBMizgFBVV95cUxNYmo1eVl3Yi1pcWVwMlRGcjR0azlyXzM1LUUwZUhGaFN5T2VyZ29QTUs2ZUpueWtKM0o3QW1lbEF4a0plVUhPaFZLLWE5Q3hCN1NwRzVyUU9vY3IyTnE2NkQ5Q2E3TE5QbFdLSk95aG9vb1gwdHc1QW1IekdqV0JVRFFYUUdiSGRnZmM1djQwYVRldlN6SzI4WW9WbEhVRGlnZlZEZ2FuRnMtTDJiMGQ5OVk2d05pQU1fcFRjWDQ3YmlMa2V5YXVhM2dGckVlZw?oc=5) — _Microsoft_ |
-| ⚖️ [**Law Firm Radar**](https://github.com/Subhadeep998/Law-Firm-Radar) | [Big Law’s free-agency era is reshaping Chicago’s legal power structure](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSjFfVzJEak1tM1pnWUUzdXFaSGdJU2FSWXBvT0pwME9DV25nTGVLaGN2dWR0cmVOYjlIZkpFQUdYYy1ReHo5OXpmUFF1UFRwNWplQUNRc3RxUDVzdWJiRWxZajhMUFBvS18zUFVtb0dYWVZxNHY3RmJ6WVlFWGFweXJ6Smpfajcz?oc=5) — _Kirkland Ellis_ |
+| 🏢 [**Company Radar**](https://github.com/Subhadeep998/Global-Company-Radar) | [General Availability of Taiwan North Cloud Region](https://news.google.com/rss/articles/CBMiogFBVV95cUxPOU14ajNTRzdvcHE1bUttb1JUOUhQQ01XU2t1NmVnODc4aDRBREFmSjlJbGp5Nkl3V2lNVG5URTQzRFVFR0xQalJTbHRHMXRMV3o5WE9rYVB6ZDVDdmt1TUNOUThIdU1KX0w1Q3ZGVUw0YmNyQ2s5VDJLdjQ5ZmpkS0N4WEtTaWRueXQ4OXVVamNFMXlxaWpHSDdmZDNCb2h5WWc?oc=5) — _Microsoft_ |
+| ⚖️ [**Law Firm Radar**](https://github.com/Subhadeep998/Law-Firm-Radar) | [FT Names Three Crowns CEO Intrapreneur Award Winner](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQk9NcVg4OHdlYTZUYnE4aGROektrRklldkNMUWVuWWdWZXJveng1X1VrSEpqdmRYaVRCVWNMS3pZX1VxWUJSZDhJVmxqbDJUZTNPeGRkWFg4MXFXcDI0eFFPQkZNQUFYZmU3bEFCZjAtYnZSTzFBUXR5MlVvbkhKRk5PQzBuUXNIZXhRa1k5NktCdw?oc=5) — _Kirkland Ellis_ |
 | 🔬 [**Science Radar**](https://github.com/Subhadeep998/Science-Research-Radar) | [A compendium of influenza virus host-dependency factors revealed by parallel CRISPR screening](https://doi.org/10.1016/j.cell.2026.11.016) — _Cell_ |
-| 🤖 [**AI Docs Hub**](https://github.com/Subhadeep998/AI-Developer-Docs-Hub) | [openai/openai-python **v3.65.0**](https://github.com/openai/openai-python/releases/tag/v3.65.0) — _released 2026-12-05_ |
-| 🇮🇳 [**India Dashboard**](https://github.com/Subhadeep998/India-Development-Dashboard) | [Small and Medium Enterprises Growth Fund](https://news.google.com/rss/articles/CBMid0FVX3lxTFBiaXJyZWxMYlVfSmFkMmM0aVMzWE1vN09qTm4zdDVYNEx6WWxLMHBrUGZVRFljZjFtMTNfR3pfSVQ2Qm9KRjkxX3Fwd01kRFlkXzFWZHViZFNjQjc4b0pBQm5lMjQxRHdYX0ZHWjF4c0o5OUJHamVF?oc=5) — _PIB_ |
+| 🤖 [**AI Docs Hub**](https://github.com/Subhadeep998/AI-Developer-Docs-Hub) | [googleapis/python-genai **v3.8.0**](https://github.com/googleapis/python-genai/releases/tag/v3.8.0) — _released 2026-12-08_ |
+| 🇮🇳 [**India Dashboard**](https://github.com/Subhadeep998/India-Development-Dashboard) | [President of India Awards President’s Medal for Distinguished Services & Medal for Meritorious Service](https://news.google.com/rss/articles/CBMifEFVX3lxTE11X3pSd3k0SUhYNmkwNTAxQVVuNGloSXVmN2FaQl9NV2E4eFhUOGkyMTRISWcwMGZMdjlrNWRZdnl2ZDd4V2hFeVR1VlNxSmx4X1NJMXg2YzUwdVBIXzlCOWExNjkwcmlnSkJZakh2dXBCVTQ5Ym5jdnl0VFE?oc=5) — _PIB_ |
 
-<sub>8 open-knowledge hubs · 5 refresh daily · updated automatically 07 Dec 2026 · all free and open</sub>
+<sub>8 open-knowledge hubs · 5 refresh daily · updated automatically 08 Dec 2026 · all free and open</sub>
 <!-- live:end -->
 
 ---
