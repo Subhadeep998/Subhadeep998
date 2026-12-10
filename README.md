@@ -116,12 +116,12 @@ Eight free hubs for students, researchers and professionals. **Star ⭐ the ones
 | Radar | Today's top item |
 |:--|:--|
 | 🏢 [**Company Radar**](https://github.com/Subhadeep998/Global-Company-Radar) | [Microsoft Patch Tuesday, December 2026 Security Update Review](https://news.google.com/rss/articles/CBMixgFBVV95cUxNOEFZZ2pVS28xR1dHcXhFSWNiVnRkWXp6S042dnZlVGRUZmFXMDRzUHFvT2YyelBuSDBXd0hNLUlYTGd0U05BblBEZXkyTHFEZloxVUpwc1R3N2YyS1pWSDJ1ZURnWmpBS2xkS0oyM1NOUzdXQzhyRm91MW5KWXBURHd6cVRrZko3eGttTjdyQzhxaExkN0xmTEtyYkZMSEphcVJoMVRUVElnbHRXLU9GTVY4RWEwRXlVVmVFZE1Kb1EwUmwtdHc?oc=5) — _Microsoft_ |
-| ⚖️ [**Law Firm Radar**](https://github.com/Subhadeep998/Law-Firm-Radar) | [Kirkland & Ellis To Fund 25 Two-Year Public Interest Fellowships](https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzN1UjM2WGhKVy1GSk5nMk9tZ3JaRDBaYmg0RFpZTkNvekg3dHpPVXlxNHZQUDRiRkJ2QXNZaThvejFPeTZLNW9WcGJqSlpkS05palAwd3g2dG90NWlRVWdxVzNrdkszZHhSREhUb0pXb1J3YkNocXdVVkNwdXVBVUt3blk2OGVEVzRFWUhaV2l3V0FUc3BxYnV5MXdHcVh3TmlUVFNwS1VHaDd1WTBnQ2tCVlg?oc=5) — _Kirkland Ellis_ |
-| 🔬 [**Science Radar**](https://github.com/Subhadeep998/Science-Research-Radar) | [Photochemical deconstruction of alkenes into alkylating reagents](https://doi.org/10.1038/s41586-026-11502-7) — _Nature_ |
-| 🤖 [**AI Docs Hub**](https://github.com/Subhadeep998/AI-Developer-Docs-Hub) | [microsoft/vscode **1.150.0**](https://github.com/microsoft/vscode/releases/tag/1.150.0) — _released 2026-12-09_ |
-| 🇮🇳 [**India Dashboard**](https://github.com/Subhadeep998/India-Development-Dashboard) | [Cabinet approves National Policy for Heritage Public-Private Partnerships to transform India's heritage lands…](https://news.google.com/rss/articles/CBMifkFVX3lxTFBUNXgwZnpHNGtjMm5XTzRwX0FwUHFNdzhVU05HeEtPZDd1bVRuZE5LaDJFRVJQeWFDZS11ZWJxMmNHVnRpLWxyWUJ5S3plbjBwTHI4MTZ0ZE9tQmFTRmN3VGJiSk5TcXpZSzBURElCaWg3YlFkN1dmekNRSk1LZw?oc=5) — _PIB_ |
+| ⚖️ [**Law Firm Radar**](https://github.com/Subhadeep998/Law-Firm-Radar) | [Kirkland & Ellis Revenue, Profits Per Partner and Pay: The World's Biggest Law Firm Explained](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aOFdYNWFrbGxxZ1hSUkdXeF9aTkJmaHI3M3lDbE9CM0FMcGpudDBDQldKemVUbExodUN6SC0zbVVyaVVHTGlxY3JZOE5pMTRCYWJIUGVheXlBY1k?oc=5) — _Kirkland Ellis_ |
+| 🔬 [**Science Radar**](https://github.com/Subhadeep998/Science-Research-Radar) | [Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer](https://doi.org/10.1056/nejmoa2611997) — _The New England Journal of Medicine_ |
+| 🤖 [**AI Docs Hub**](https://github.com/Subhadeep998/AI-Developer-Docs-Hub) | [langchain-ai/langgraph **1.3.1**](https://github.com/langchain-ai/langgraph/releases/tag/1.3.1) — _released 2026-12-10_ |
+| 🇮🇳 [**India Dashboard**](https://github.com/Subhadeep998/India-Development-Dashboard) | [NLMC facilitates completion of financial transactions worth over ₹1,166 crore for three MTNL properties in Ne…](https://news.google.com/rss/articles/CBMia0FVX3lxTE43SzlLRW9mYzZXei1NZHB2cDVEam5SN2RHTDRLbGNfVHpKSDZLWWFENHkzazMzenFuMmdzczVsTW0wNXhGZ1J5S09USlBiVnpPTHM3QVZ6N1h2U1p1OWQ1bm54YkdJcXllREZz?oc=5) — _PIB_ |
 
-<sub>8 open-knowledge hubs · 5 refresh daily · updated automatically 09 Dec 2026 · all free and open</sub>
+<sub>8 open-knowledge hubs · 5 refresh daily · updated automatically 10 Dec 2026 · all free and open</sub>
 <!-- live:end -->
 
 ---
