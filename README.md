@@ -115,11 +115,11 @@ Eight free hubs for students, researchers and professionals. **Star ⭐ the ones
 <!-- live:start -->
 | Radar | Today's top item |
 |:--|:--|
-| 🏢 [**Company Radar**](https://github.com/Subhadeep998/Global-Company-Radar) | [Microsoft Patch Tuesday, December 2026 Security Update Review](https://news.google.com/rss/articles/CBMixgFBVV95cUxNOEFZZ2pVS28xR1dHcXhFSWNiVnRkWXp6S042dnZlVGRUZmFXMDRzUHFvT2YyelBuSDBXd0hNLUlYTGd0U05BblBEZXkyTHFEZloxVUpwc1R3N2YyS1pWSDJ1ZURnWmpBS2xkS0oyM1NOUzdXQzhyRm91MW5KWXBURHd6cVRrZko3eGttTjdyQzhxaExkN0xmTEtyYkZMSEphcVJoMVRUVElnbHRXLU9GTVY4RWEwRXlVVmVFZE1Kb1EwUmwtdHc?oc=5) — _Microsoft_ |
+| 🏢 [**Company Radar**](https://github.com/Subhadeep998/Global-Company-Radar) | [Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET](https://news.google.com/rss/articles/CBMib0FVX3lxTFB5OHNYeDhJN0U2c1JLZVlNYnNGN2lrXzZ3V0ZIRUFOTV9vMG5TZ3ZrUFFsOWVUektnazgteE9YUGlDMDcyaGZTUUVxaVJlOHZmZHFZNnZGc1NOcDhkZjVORG1TWGNWWVNyeGhNNl8zWQ?oc=5) — _Microsoft_ |
 | ⚖️ [**Law Firm Radar**](https://github.com/Subhadeep998/Law-Firm-Radar) | [Kirkland & Ellis Revenue, Profits Per Partner and Pay: The World's Biggest Law Firm Explained](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aOFdYNWFrbGxxZ1hSUkdXeF9aTkJmaHI3M3lDbE9CM0FMcGpudDBDQldKemVUbExodUN6SC0zbVVyaVVHTGlxY3JZOE5pMTRCYWJIUGVheXlBY1k?oc=5) — _Kirkland Ellis_ |
-| 🔬 [**Science Radar**](https://github.com/Subhadeep998/Science-Research-Radar) | [Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer](https://doi.org/10.1056/nejmoa2611997) — _The New England Journal of Medicine_ |
-| 🤖 [**AI Docs Hub**](https://github.com/Subhadeep998/AI-Developer-Docs-Hub) | [langchain-ai/langgraph **1.3.1**](https://github.com/langchain-ai/langgraph/releases/tag/1.3.1) — _released 2026-12-10_ |
-| 🇮🇳 [**India Dashboard**](https://github.com/Subhadeep998/India-Development-Dashboard) | [NLMC facilitates completion of financial transactions worth over ₹1,166 crore for three MTNL properties in Ne…](https://news.google.com/rss/articles/CBMia0FVX3lxTE43SzlLRW9mYzZXei1NZHB2cDVEam5SN2RHTDRLbGNfVHpKSDZLWWFENHkzazMzenFuMmdzczVsTW0wNXhGZ1J5S09USlBiVnpPTHM3QVZ6N1h2U1p1OWQ1bm54YkdJcXllREZz?oc=5) — _PIB_ |
+| 🔬 [**Science Radar**](https://github.com/Subhadeep998/Science-Research-Radar) | [Gene therapy improves phenotypes in a SHANK3 marmoset model of autism](https://doi.org/10.1038/s41586-026-11397-4) — _Nature_ |
+| 🤖 [**AI Docs Hub**](https://github.com/Subhadeep998/AI-Developer-Docs-Hub) | [anthropics/anthropic-sdk-python **v2.20.0**](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0) — _released 2026-12-10_ |
+| 🇮🇳 [**India Dashboard**](https://github.com/Subhadeep998/India-Development-Dashboard) | [NLMC facilitates completion of financial transactions worth over ₹1,166 crore for three MTNL properties in Ne…](https://news.google.com/rss/articles/CBMiaEFVX3lxTE51RDFJNldsREdxUENncnJaQ0ExT0ltVUdVcFJlU0Vnelc5QmQyVkZuZlRwSzF3R0VtM3ZGb2NkS05yVTBJWHBaR3A2UEpJRUlncjRLUEtWcXdXQXlMM2VUaVloaFRqYkUy?oc=5) — _PIB_ |
 
 <sub>8 open-knowledge hubs · 5 refresh daily · updated automatically 10 Dec 2026 · all free and open</sub>
 <!-- live:end -->
