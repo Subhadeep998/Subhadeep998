@@ -115,13 +115,13 @@ Eight free hubs for students, researchers and professionals. **Star ⭐ the ones
 <!-- live:start -->
 | Radar | Today's top item |
 |:--|:--|
-| 🏢 [**Company Radar**](https://github.com/Subhadeep998/Global-Company-Radar) | [Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET](https://news.google.com/rss/articles/CBMib0FVX3lxTFB5OHNYeDhJN0U2c1JLZVlNYnNGN2lrXzZ3V0ZIRUFOTV9vMG5TZ3ZrUFFsOWVUektnazgteE9YUGlDMDcyaGZTUUVxaVJlOHZmZHFZNnZGc1NOcDhkZjVORG1TWGNWWVNyeGhNNl8zWQ?oc=5) — _Microsoft_ |
-| ⚖️ [**Law Firm Radar**](https://github.com/Subhadeep998/Law-Firm-Radar) | [Kirkland & Ellis Revenue, Profits Per Partner and Pay: The World's Biggest Law Firm Explained](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aOFdYNWFrbGxxZ1hSUkdXeF9aTkJmaHI3M3lDbE9CM0FMcGpudDBDQldKemVUbExodUN6SC0zbVVyaVVHTGlxY3JZOE5pMTRCYWJIUGVheXlBY1k?oc=5) — _Kirkland Ellis_ |
+| 🏢 [**Company Radar**](https://github.com/Subhadeep998/Global-Company-Radar) | [Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards…](https://news.google.com/rss/articles/CBMilgFBVV95cUxNY243aGhybVVJR2dHLXFEQ3lSbmZ0cjBlOHY3OEU1VkdCTUFYckpsS1RSRUZIMk5xSGFkNV9JXzI3WHk1c1ktcE5GREZWWDhSbUpBaUFIb3pUSFRwQmtYRXNFMlRuU0FrWjBYT0JzTmZxdjVsOWRNQjQ4QzNmd0ZIQ1MzaEhlcUE2T3FhdjBNcDZ0enV1OFE?oc=5) — _Microsoft_ |
+| ⚖️ [**Law Firm Radar**](https://github.com/Subhadeep998/Law-Firm-Radar) | [Watkins Advises Perimeter Compute in US$41 Million Seed Financing](https://news.google.com/rss/articles/CBMimAFBVV95cUxNYjVia0hUSjNMZHFic0l4ZjhpV1UzaU5wMGo1YUZCRGgwc3cxSkJUT3dCYVdBb3h1TVhkRjZxblA3Q2NnWUZHS2lfMXhHOU03MEpPWm9yMzdGSzd6d0tnQ29NeVhLVTlnWV9fQWxyUHo3OFFDSm1oUGZmeUM4U2ExRkhRZHJqQWRHaU95emVFaDN5c0Fsd0VFXw?oc=5) — _Latham Watkins_ |
 | 🔬 [**Science Radar**](https://github.com/Subhadeep998/Science-Research-Radar) | [Gene therapy improves phenotypes in a SHANK3 marmoset model of autism](https://doi.org/10.1038/s41586-026-11397-4) — _Nature_ |
-| 🤖 [**AI Docs Hub**](https://github.com/Subhadeep998/AI-Developer-Docs-Hub) | [anthropics/anthropic-sdk-python **v2.20.0**](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0) — _released 2026-12-10_ |
-| 🇮🇳 [**India Dashboard**](https://github.com/Subhadeep998/India-Development-Dashboard) | [NLMC facilitates completion of financial transactions worth over ₹1,166 crore for three MTNL properties in Ne…](https://news.google.com/rss/articles/CBMiaEFVX3lxTE51RDFJNldsREdxUENncnJaQ0ExT0ltVUdVcFJlU0Vnelc5QmQyVkZuZlRwSzF3R0VtM3ZGb2NkS05yVTBJWHBaR3A2UEpJRUlncjRLUEtWcXdXQXlMM2VUaVloaFRqYkUy?oc=5) — _PIB_ |
+| 🤖 [**AI Docs Hub**](https://github.com/Subhadeep998/AI-Developer-Docs-Hub) | [anthropics/claude-agent-sdk-python **v0.2.192**](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.192) — _released 2026-12-11_ |
+| 🇮🇳 [**India Dashboard**](https://github.com/Subhadeep998/India-Development-Dashboard) | [Government of India and ADB sign three loan agreements worth over $366 million for development projects in Ka…](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxcHlrOHVxVS1DaGlDYmRrX1cteXZUSnlsalgtRDVRTU03NUFvU1BNR184Z2w3VnFvcTBRbDYxV0dyek1jQVZmTWdWdUp3bVpPcklMSmNkd2RSY2JOQXlmVlczM0pDWUJl?oc=5) — _PIB_ |
 
-<sub>8 open-knowledge hubs · 5 refresh daily · updated automatically 10 Dec 2026 · all free and open</sub>
+<sub>8 open-knowledge hubs · 5 refresh daily · updated automatically 11 Dec 2026 · all free and open</sub>
 <!-- live:end -->
 
 ---
