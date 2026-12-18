@@ -115,13 +115,13 @@ Eight free hubs for students, researchers and professionals. **Star ⭐ the ones
 <!-- live:start -->
 | Radar | Today's top item |
 |:--|:--|
-| 🏢 [**Company Radar**](https://github.com/Subhadeep998/Global-Company-Radar) | [Microsoft says AI speaks in a secret 'neuralese' language](https://news.google.com/rss/articles/CBMigwFBVV95cUxPbDVYNXJVZ3VYWXJEU2JITksyazlsYkwwa2ZEbnVacXcxTmlrSG9STzdGOXlGbnN2d3N4aHBaeWNmM1VGNXFCWVlzd0x6UHNyWl9TZTRBTy1aaDAzUWR5ZG9pR1pES2NMOUdCTlhabS1oTnEyaTU0VWlhU0JjVnkzeEZLTQ?oc=5) — _Microsoft_ |
-| ⚖️ [**Law Firm Radar**](https://github.com/Subhadeep998/Law-Firm-Radar) | [Kirkland & Ellis hits capacity at 2005 Market after hiring binge grows office to almost 40 lawyers](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSmRPY2RXRWw4WW4zeHBrQlNaLTFkSTNGbDVsZ0Y0aVNWYnREeTB1VHZ5M3ZjcGNtSjhfRHp6MXltcXNjV2ZuWUJpdXRhUlZyRDZ5eVlJMUlvYndFdFpPbW1PR2tkdUNwYlZNSzFDUDNFTGtvcm1rcEpHSTV0LXkwbHZ1UXFPMU0xNHlfREduaDJRYnZ2UzFIY0ltLXZMTmlkVTJMOTBB?oc=5) — _Kirkland Ellis_ |
-| 🔬 [**Science Radar**](https://github.com/Subhadeep998/Science-Research-Radar) | [Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria](https://doi.org/10.1056/nejmoa2613896) — _The New England Journal of Medicine_ |
-| 🤖 [**AI Docs Hub**](https://github.com/Subhadeep998/AI-Developer-Docs-Hub) | [google/adk-python **v2.17.0**](https://github.com/google/adk-python/releases/tag/v2.17.0) — _released 2026-12-17_ |
-| 🇮🇳 [**India Dashboard**](https://github.com/Subhadeep998/India-Development-Dashboard) | [Raksha Mantri calls for practising the teachings of Thiruvalluvar in everyday life](https://news.google.com/rss/articles/CBMifEFVX3lxTFBOWUt2eTZva0Q1NjQtLUJCN01YbVZZUDhwbkdCajU1WTlLeWxEOGt3cXJsa2swbWtPTXV0TjZ6LUlnbkl1Zm80V05icEVUNHlXeDQyVTBlNFFqcF9ucGJMWUhBNHhJNlRtUDFsbGtnYUkyeVRCc2syeld5dTA?oc=5) — _PIB_ |
+| 🏢 [**Company Radar**](https://github.com/Subhadeep998/Global-Company-Radar) | [Meet the new Gemini agent, built to stay steps ahead](https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5) — _Alphabet Google_ |
+| ⚖️ [**Law Firm Radar**](https://github.com/Subhadeep998/Law-Firm-Radar) | [Ropes & Gray, Skadden Steer $2.2B Trimble Carve-Out Deal](https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDBmME9jcFppdzJzQkdEa0N4ZTVyVU5xMmJwNDJ3dEliakFza1A3MWpHamFYVlVCclJ6Rzdrcll5ZFo0UkFfVGVaUHY2cjVzLXB4OHljdWp2VmswUHlwYzRyZEpoZF9zNkR3SlhZMzUxZGN0SnlFZE1NNHhraV9rS2R4LVVhOV9IbUhkWUNkaGhCUng3VVZ30gFWQVVfeXFMTmJmb2d4WmhDdnJjclhOaWpjMUVWSjlhT3lPeWNTc2pHQVFMMWdVOXU2THNPY2V6WDNRYTF5X05rUDNtcldXTVY5LWQxQ1NSejVla005Z1E?oc=5) — _Ropes Gray_ |
+| 🔬 [**Science Radar**](https://github.com/Subhadeep998/Science-Research-Radar) | [Computational design of a zero-radius proximity labelling enzyme](https://doi.org/10.1038/s41586-026-11398-3) — _Nature_ |
+| 🤖 [**AI Docs Hub**](https://github.com/Subhadeep998/AI-Developer-Docs-Hub) | [anthropics/claude-code **v2.1.352**](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) — _released 2026-12-17_ |
+| 🇮🇳 [**India Dashboard**](https://github.com/Subhadeep998/India-Development-Dashboard) | [Union Health Ministry Releases The National Health Accounts Estimates for India 2022-23](https://news.google.com/rss/articles/CBMie0FVX3lxTE1BSjJ4S1c3TjJ2ZnJ0cEZsTnVCSGo3V0RjdTAzT3VoUEpCZUZ0Z2RRN3NtSjlocHZsZXNza09sMVJITk5QX1dCVk5TSlJ1Q0ZXaUdlSkROdEhsYUxsZmxabVM3OWpxWWc2Wkdoc1EzNTVVb2RHQ3Y0di02aw?oc=5) — _PIB_ |
 
-<sub>8 open-knowledge hubs · 5 refresh daily · updated automatically 17 Dec 2026 · all free and open</sub>
+<sub>8 open-knowledge hubs · 5 refresh daily · updated automatically 18 Dec 2026 · all free and open</sub>
 <!-- live:end -->
 
 ---
