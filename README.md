@@ -115,13 +115,13 @@ Eight free hubs for students, researchers and professionals. **Star ⭐ the ones
 <!-- live:start -->
 | Radar | Today's top item |
 |:--|:--|
-| 🏢 [**Company Radar**](https://github.com/Subhadeep998/Global-Company-Radar) | [Meet the new Gemini agent, built to stay steps ahead](https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5) — _Alphabet Google_ |
-| ⚖️ [**Law Firm Radar**](https://github.com/Subhadeep998/Law-Firm-Radar) | [Kirkland & Ellis Data Breach: Files Accessed in Oct. 2026](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUU82cE5DOWFvMVQ5V1lTcDg2X09seFp1cDZNWGo0T2FXYVlGc3pxYndKTVNObUpJWC0yVVJURndhRGJ4dkhabDZYQW9xajhhanZMOC1lTVZLWkxOYUl3VTF4bTBldFNwSEQta2MzdFZZYnMzYWhOT2l4dkN6N3dFT0g3N2s4bUlhR3pZ?oc=5) — _Kirkland Ellis_ |
-| 🔬 [**Science Radar**](https://github.com/Subhadeep998/Science-Research-Radar) | [Computational design of a zero-radius proximity labelling enzyme](https://doi.org/10.1038/s41586-026-11398-3) — _Nature_ |
-| 🤖 [**AI Docs Hub**](https://github.com/Subhadeep998/AI-Developer-Docs-Hub) | [google/adk-python **v1.40.0**](https://github.com/google/adk-python/releases/tag/v1.40.0) — _released 2026-12-18_ |
-| 🇮🇳 [**India Dashboard**](https://github.com/Subhadeep998/India-Development-Dashboard) | [Union Health Ministry Releases The National Health Accounts Estimates for India 2022-23](https://news.google.com/rss/articles/CBMie0FVX3lxTE1BSjJ4S1c3TjJ2ZnJ0cEZsTnVCSGo3V0RjdTAzT3VoUEpCZUZ0Z2RRN3NtSjlocHZsZXNza09sMVJITk5QX1dCVk5TSlJ1Q0ZXaUdlSkROdEhsYUxsZmxabVM3OWpxWWc2Wkdoc1EzNTVVb2RHQ3Y0di02aw?oc=5) — _PIB_ |
+| 🏢 [**Company Radar**](https://github.com/Subhadeep998/Global-Company-Radar) | [You Have 4 Days Left to Claim Your Part of Apple's $250 Million Siri AI Settlement. Here's How](https://news.google.com/rss/articles/CBMipAFBVV95cUxOWmZpQi0tWnRBdWxpUGQzLUdtNUVGT200LWViaEVMbGM3T2kwT3FvNGhtTlRxb25adjJvMFI4cFJCam9PeFUxLVlDMFRhdzNUVGk5RjI2dFFxM2VOb2ZqV0taSmo2cXV1aEtFOFhDTFdWQWhhZWU1a3Y3ZjVyTEJDS1JNcFF1MG5uUUtoeFdrOUdib2Zzd1N4QmY4Z0pFZExwUkszdw?oc=5) — _Apple_ |
+| ⚖️ [**Law Firm Radar**](https://github.com/Subhadeep998/Law-Firm-Radar) | [Wachtell Lipton Salary 2026: Associate Pay, Bonuses and $12.15m Partner Profits](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KZXhaZGJzZWs2YVFJNElxWEhISGJHRHM3bVRPbjRSeFZfckc4YXVHb2k5Zk9YUnVVU0c2MUpuMVc3XzFmMEtlZlBYS2xjaFJabzRFWVJid2ZRS1E?oc=5) — _Cravath Swaine Moore_ |
+| 🔬 [**Science Radar**](https://github.com/Subhadeep998/Science-Research-Radar) | [Descriptor-guided coordination engineering for perovskite-CIGS tandems](https://doi.org/10.1038/s41586-026-11536-x) — _Nature_ |
+| 🤖 [**AI Docs Hub**](https://github.com/Subhadeep998/AI-Developer-Docs-Hub) | [anthropics/anthropic-sdk-python **v2.23.0**](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0) — _released 2026-12-18_ |
+| 🇮🇳 [**India Dashboard**](https://github.com/Subhadeep998/India-Development-Dashboard) | [A New Push for Construction Equipment Manufacturing](https://news.google.com/rss/articles/CBMihwFBVV95cUxOT0pBOVdOSFRkZ3ltNXRrR1V0T2NnSWw3RmZBeHN4LU1vYkZtRC1zeWwxZEk3aC1yRFpMdWJ1WDlybm1OYkhnOWJUdWo4UWVuYjV4VTVueWwtNUdjcFI3UlhvdkIzaWNnOFdDTEtwclN4LVpVbTBUQ1dZeFMyeUtxWHVwWmg5d28?oc=5) — _PIB_ |
 
-<sub>8 open-knowledge hubs · 5 refresh daily · updated automatically 18 Dec 2026 · all free and open</sub>
+<sub>8 open-knowledge hubs · 5 refresh daily · updated automatically 19 Dec 2026 · all free and open</sub>
 <!-- live:end -->
 
 ---
