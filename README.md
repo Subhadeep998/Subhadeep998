@@ -115,13 +115,13 @@ Eight free hubs for students, researchers and professionals. **Star ⭐ the ones
 <!-- live:start -->
 | Radar | Today's top item |
 |:--|:--|
-| 🏢 [**Company Radar**](https://github.com/Subhadeep998/Global-Company-Radar) | [Apple iPhone settlement: You're running out of time to file a claim](https://news.google.com/rss/articles/CBMidEFVX3lxTE5JblZ2NlQ0UUdZNFFJWlVGanQ4SGs0SVBsZnVWUVN3MVRSbnVLVkVkQ1lMV19uTklsbTlubmZNbDZQUmhQRnBOS1E3dkttLS1FWHhXZXdqT0I3cVZZZ2o3SktoWF9QOVdKdWFMaG9PbFh1Z294?oc=5) — _Apple_ |
-| ⚖️ [**Law Firm Radar**](https://github.com/Subhadeep998/Law-Firm-Radar) | [Skadden Salary 2026: Associate Pay, Bonuses and $7.01m Partner Profits](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aaEtycm1ycFBzaE42eFJ4SnFVeEdvUl9DOWc3WDgzVjJ5UmtaSkpvY2xqWHJaYzIzOHdhRUZIZFFYOXU2dUlJUFFXZmVRTWVC?oc=5) — _Skadden_ |
+| 🏢 [**Company Radar**](https://github.com/Subhadeep998/Global-Company-Radar) | [This Website Sells Apple Products You Can't Buy From Apple Itself](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rRHJ3WGVwX1ZfSXJ0My1jOHVfZ1c0RTZwRjg3Z2ZaWjZ0Mk13T3BfYlF5WmpkMjE1clIxa1NEX2RPd1dHeWhTY3NvaTNxNldBcWNldHcxbDNTQVNNd2xJQ3R6Z2doQQ?oc=5) — _Apple_ |
+| ⚖️ [**Law Firm Radar**](https://github.com/Subhadeep998/Law-Firm-Radar) | [Inside the Courts – An Update From Skadden Securities Litigators](https://news.google.com/rss/articles/CBMie0FVX3lxTE96Mm5nalF6OERjRUVJUGxCTm5BbmlWaU9DZEctOXk4cXlUMXZ5VmtTNF92dkhRU1ppWk0td0tPRXVwRUhsSGprQnZrZnB3Sk9TNGNPdUxnOWU5aFgzdk1DVTJadnBOblhkZDlXRjhtZ19kM2VrVUZNZ0ZvRQ?oc=5) — _Skadden_ |
 | 🔬 [**Science Radar**](https://github.com/Subhadeep998/Science-Research-Radar) | [Red-shifted chemigenetic glutamate indicators for recording multiplexed neural computation](https://doi.org/10.1016/j.cell.2026.11.033) — _Cell_ |
 | 🤖 [**AI Docs Hub**](https://github.com/Subhadeep998/AI-Developer-Docs-Hub) | [microsoft/vscode **1.151.1**](https://github.com/microsoft/vscode/releases/tag/1.151.1) — _released 2026-12-19_ |
-| 🇮🇳 [**India Dashboard**](https://github.com/Subhadeep998/India-Development-Dashboard) | [YEAR END REVIEW - 2026](https://news.google.com/rss/articles/CBMibEFVX3lxTE9fckd0clBWdWRFS205SXBWTWVNaHFINWlya1dGU3lFRnlvOTZ1aWZwNEE2akQ2UkpMM19WQXZsMjhZUGFJNWptV0RnQndhTEk0WS14blluUXFJYVpvRmZxSkdQZW80TU95NWRCUw?oc=5) — _PIB_ |
+| 🇮🇳 [**India Dashboard**](https://github.com/Subhadeep998/India-Development-Dashboard) | [Prime Minister Shri Narendra Modi addresses media ahead of the start of the Winter Session of Parliament](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sQXRWU2tLcVhON3JiUWk2WUp5ampoeG92ZXNKbjU3VzBManJ2OHRsbjdQRkp3clVhbTZKWFVKOEw4ZUEydUVvS0NkX01uTFZsZ2tveHhWVjhBUGw5NV9KWk9ZZDFYNzly?oc=5) — _PIB_ |
 
-<sub>8 open-knowledge hubs · 5 refresh daily · updated automatically 20 Dec 2026 · all free and open</sub>
+<sub>8 open-knowledge hubs · 5 refresh daily · updated automatically 21 Dec 2026 · all free and open</sub>
 <!-- live:end -->
 
 ---
