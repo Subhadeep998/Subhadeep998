@@ -115,13 +115,13 @@ Eight free hubs for students, researchers and professionals. **Star ⭐ the ones
 <!-- live:start -->
 | Radar | Today's top item |
 |:--|:--|
-| 🏢 [**Company Radar**](https://github.com/Subhadeep998/Global-Company-Radar) | [AI diffusion to workforce readiness: Microsoft Elevate and SBI Foundation bring together BFSI leaders & banki…](https://news.google.com/rss/articles/CBMihgFBVV95cUxQQkJNeEtmSG81WGdsNnVtMDBOXzdSZDRRUW5oeXJ2UThzT2ttVVgzWUtOV1czWVRmZ0FwcnA2Z3NxMEdEc1QzV3NUeS1keXBmd0ZJWXJPTlYxcFNkNjBjZHY5cmNCMGN2a24wNFJVSnVJOFVHS20xa1JLdkE1WkNPNkVHY0lrdw?oc=5) — _Microsoft_ |
-| ⚖️ [**Law Firm Radar**](https://github.com/Subhadeep998/Law-Firm-Radar) | [Latham & Watkins Salary 2026: Associate Pay, Bonuses, London NQ and Partner Profits](https://news.google.com/rss/articles/CBMiWkFVX3lxTE40dC1ZbzZ0Z2xFN2tYbzRUMmZGTk9UTU0yblU4QVpyT3RXY0xmUFV0dUpsNVFDaW8tc2k3STNyRFZOcml3SnZ3Q2JtMnBFdXlZc2ZySmpyRGpVQQ?oc=5) — _Kirkland Ellis_ |
-| 🔬 [**Science Radar**](https://github.com/Subhadeep998/Science-Research-Radar) | [Red-shifted chemigenetic glutamate indicators for recording multiplexed neural computation](https://doi.org/10.1016/j.cell.2026.11.033) — _Cell_ |
-| 🤖 [**AI Docs Hub**](https://github.com/Subhadeep998/AI-Developer-Docs-Hub) | [anthropics/claude-code **v2.1.355**](https://github.com/anthropics/claude-code/releases/tag/v2.1.355) — _released 2026-12-22_ |
-| 🇮🇳 [**India Dashboard**](https://github.com/Subhadeep998/India-Development-Dashboard) | [Year End Review 2026: Ministry of Tourism](https://news.google.com/rss/articles/CBMia0FVX3lxTE1FZldwd1dWWlZwOEZLeTNiLXlKSzBDMml5TTRsRFlSSE1CUzBIYzd1RzVuWURwTTJjeWFnSFo3Q2h5WEIzV2YzZElNVU9YNG5UbzZDT3EzYUtTdEc4Mk95alRhSzN6VGZ4azJZ?oc=5) — _PIB_ |
+| 🏢 [**Company Radar**](https://github.com/Subhadeep998/Global-Company-Radar) | [Defending against a critical JSON.parse vulnerability in Node.js](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR1k3Yk9ibGxLSlFUWTJzeU5HLUlQbjNIN1RNTjFObDFwcUlyTURZTlJoYlNFOGZpYUZISkZMQ3I3Z3Rkbi1sdl9FbnFWUjZDa0N6SFNCeEhlWUN4NkFGVVZQT3Z4R2VyeWJ0VWV5Zk9lWVZ5VUg3YWNSUlk0ZHgtb2lzcXl2Tjd6dnRMOVI4eWxSamh6SG9HOC1HMUpFckFJOHlpOG1oQzczbTYyVDM4eUk1QVpqWVpx?oc=5) — _Microsoft_ |
+| ⚖️ [**Law Firm Radar**](https://github.com/Subhadeep998/Law-Firm-Radar) | [Kirkland & Ellis Salary 2026: Associate Pay, Bonuses, London NQ and Partner Profits](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ta0FmS0MyUmxUX0Z3WWthMk82SnpRbkpURU5lQ3FJeGc3MGJCZGo5STQ0eW9iTTFfN3RLamcxTFd3VllaTlRpYktYeTFZWk1fdGg2ckJhLWpZUQ?oc=5) — _Kirkland Ellis_ |
+| 🔬 [**Science Radar**](https://github.com/Subhadeep998/Science-Research-Radar) | [The neural basis of spatial exploration and decision-making](https://doi.org/10.1073/pnas.2521801123) — _PNAS_ |
+| 🤖 [**AI Docs Hub**](https://github.com/Subhadeep998/AI-Developer-Docs-Hub) | [openai/openai-python **v3.76.0**](https://github.com/openai/openai-python/releases/tag/v3.76.0) — _released 2026-12-23_ |
+| 🇮🇳 [**India Dashboard**](https://github.com/Subhadeep998/India-Development-Dashboard) | [Union Health Ministry Releases The National Health Accounts Estimates for India 2022-23](https://news.google.com/rss/articles/CBMie0FVX3lxTFAtZFB4QVBKQ2tqODlXakY4UVhjaHBpUEwtQ09CY0lxdGxQdlg3blRUVEhlbUdnczRURWZ1TDU3Vk9keDlmc1ZCZDdvMlcxUEZuUVVueEdZd2NkUnFCZjVBekFsdGZRX2RueW80STdoU0pQYjlUeUNBUEd0Zw?oc=5) — _PIB_ |
 
-<sub>8 open-knowledge hubs · 5 refresh daily · updated automatically 22 Dec 2026 · all free and open</sub>
+<sub>8 open-knowledge hubs · 5 refresh daily · updated automatically 23 Dec 2026 · all free and open</sub>
 <!-- live:end -->
 
 ---
