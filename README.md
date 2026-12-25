@@ -115,13 +115,13 @@ Eight free hubs for students, researchers and professionals. **Star ⭐ the ones
 <!-- live:start -->
 | Radar | Today's top item |
 |:--|:--|
-| 🏢 [**Company Radar**](https://github.com/Subhadeep998/Global-Company-Radar) | [Zones reduces order-verification time 50% with Microsoft Foundry agents](https://news.google.com/rss/articles/CBMif0FVX3lxTFBDTUJkTHFyQ1NLZmFrcW5HSG9sX3lvc2ZMUWVTNUJ6SmNIZ01SazAwYnRZR3NxQmZ2NXFSTldBWTZsYlJhSTRLa01JU0FhV18yMDdWZEdudmV1VlFRcHN2ZTN2SUJ6bGI2TURhTmF5V0s5VjhqaGw5TExEZ3psNzA?oc=5) — _Microsoft_ |
-| ⚖️ [**Law Firm Radar**](https://github.com/Subhadeep998/Law-Firm-Radar) | [Watkins Advises GRAIL on US$402.6 Million Underwritten Public Offering of Common Stock and Pre-Funded Warrants](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRDhWNHIyaG9zRDY4SXAtZWpsMkVjUXZFb2V4RmhIY19PNlJnRk56Wl9QWm5NQVBOM2Z3b2lfaEN2RmUwS1ZHUlcydTdRWjlxVkRhQWc4N21RSFFkM25kNzVpcmJjV2M4YlIxMGM2NFpoMC00R1hkSExqSEptN3RTM184T0pxTUxxZ1NITHB1RHBHT3R4QW5EVXplNXV6d2toQkpTN1N6VElFTkx1ZFZzSnlCX2ZEWkNsTFo0ZTdDb2Q0ekYxSEg4Yko2eXZvYXVr?oc=5) — _Latham Watkins_ |
-| 🔬 [**Science Radar**](https://github.com/Subhadeep998/Science-Research-Radar) | [Filling gaps in the global atmospheric monitoring of gaseous elemental mercury](https://doi.org/10.1073/pnas.2607426123) — _PNAS_ |
+| 🏢 [**Company Radar**](https://github.com/Subhadeep998/Global-Company-Radar) | [They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSW53VHBXYjNHdjRaQXBBLVdOei1acDAxNWF0Y0ZiLTFhYWdxRjFDOGc3UHZsSWgtRjNpekhET21oSVVxRlJOWWtmNFhxb0U5MGI1eGw5NGxhZXlBMXRiSXhmR0d4c2JVai1VSzRDME1CZ01hdXFsWjZlWUdVcFFXa09iMTdVa2R6MDhETmY4NlMwY2t2OVhNMDdWZ2dMNXpPWUJhbjY5ZWlCd0hfSm5BMHA0aFFTT0hnTXFz?oc=5) — _Alphabet Google_ |
+| ⚖️ [**Law Firm Radar**](https://github.com/Subhadeep998/Law-Firm-Radar) | _Updating…_ |
+| 🔬 [**Science Radar**](https://github.com/Subhadeep998/Science-Research-Radar) | _Updating…_ |
 | 🤖 [**AI Docs Hub**](https://github.com/Subhadeep998/AI-Developer-Docs-Hub) | [anthropics/claude-code **v2.1.358**](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — _released 2026-12-24_ |
-| 🇮🇳 [**India Dashboard**](https://github.com/Subhadeep998/India-Development-Dashboard) | [In pursuance of Union Budget 2026-27 announcement, CBIC operationalises comprehensive reforms for e-commerce…](https://news.google.com/rss/articles/CBMigwFBVV95cUxOU09WWWNiTDRsWkV0ZENCbW9vTWVBQWU5N2pOYlpFRmVuY2U2SEFTbl9VZmZjOVBpMXFTV1hFNGlSZ2RkQ01oRnZ0Y3dBWDdka1ljMVFwM1J1QzE5Vlo3Vy1oNkFxX2pkdktBUjE1N2R4TkJCLWlPeGE5a29zemZFOUppQQ?oc=5) — _PIB_ |
+| 🇮🇳 [**India Dashboard**](https://github.com/Subhadeep998/India-Development-Dashboard) | [Year-End Review 2026: Ministry of New and Renewable Energy](https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZFhBcS1YcjJnWGZtNnhoYkw4eFZ5RGdKbTBBU3d0NzJQcmtPMFlXOFk2bUhWZ2hMODZGRVI1cVozOWJEVEhHbjZKVlR1dHN6U3RlaDBWYm1lWjlPMFB4eVhaaTBNX25YWURBSkIzUnNISTFIMGtvdlYxTWg?oc=5) — _PIB_ |
 
-<sub>8 open-knowledge hubs · 5 refresh daily · updated automatically 24 Dec 2026 · all free and open</sub>
+<sub>8 open-knowledge hubs · 5 refresh daily · updated automatically 25 Dec 2026 · all free and open</sub>
 <!-- live:end -->
 
 ---
